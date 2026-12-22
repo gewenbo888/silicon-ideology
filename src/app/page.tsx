@@ -360,6 +360,80 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ───────── SOVEREIGN EXECUTION ───────── */}
+      <section className="border-b border-line bg-bg-2">
+        <div className="mx-auto max-w-[1400px] px-6 py-16 md:py-24">
+          <div className="max-w-3xl mb-10">
+            <div className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber mb-2">
+              § 06 · {t({ en: "Sovereign Practice", zh: "主权实践" })}
+            </div>
+            <h2 className="font-display text-3xl md:text-5xl text-text leading-tight">
+              {t({ en: "Move from reading ideologies to owning the stack.", zh: "从研读硅谷意识形态，走向掌控自有技术栈。" })}
+            </h2>
+            <p className="text-muted mt-3 text-[15.5px] leading-relaxed">
+              {t({
+                en: "Reading theory without execution systems still costs builders 20+ hours a week and $1,663 in fragmented SaaS subscriptions. After testing 80 live MCP/x402 tools over 29 days, we packaged two direct paths so philosophical clarity turns into sovereign cashflow.",
+                zh: "只读理论却没有执行系统，每周仍会白白烧掉 20 小时与 $1,663 分散软件订阅成本。经过 29 天实测 80 套在线 MCP/x402 工具，但是大多数人仍卡在工具拼接，所以我们打包了两条直达路径，让思想图谱转化为可复利现金流。",
+              })}
+            </p>
+          </div>
+          <div className="grid md:grid-cols-2 gap-4">
+            <a
+              href="https://psyverse.fun/pay?src=silicon-ideology"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block border border-amber/40 bg-bg p-6 hover:bg-surface hover:border-amber transition-colors"
+            >
+              <div className="font-mono text-[10.5px] uppercase tracking-[0.18em] text-amber mb-2">
+                {t({ en: "Master Edition · $29 / $49 · 1v1 $499", zh: "五卷全集 · ¥99 / ¥199 · 1v1 ¥2,999" })}
+              </div>
+              <div className="font-display text-2xl md:text-3xl text-text group-hover:text-amber transition-colors leading-tight mb-2">
+                {t({ en: "Reality Sovereignty", zh: "《现实主权：一人工业联合体》" })}
+              </div>
+              <p className="text-[14px] text-muted leading-relaxed mb-4">
+                {t({
+                  en: "180,000-word 5-volume treatise + offline Web-Book + Obsidian dual-link vault for sovereign builders and silicon-agent operators.",
+                  zh: "18 万字五卷本实践论 + 离线交互 Web-Book + Obsidian 双链知识库，面向一人公司与硅基智能体架构。",
+                })}
+              </p>
+              <div className="font-mono text-[11px] uppercase tracking-[0.16em] text-amber">
+                {t({ en: "Unlock via psyverse.fun/pay →", zh: "前往数字自贩机解锁 →" })}
+              </div>
+            </a>
+            <a
+              href="https://sovereign-ai.psyverse.fun/?src=silicon-ideology"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block border border-patina/40 bg-bg p-6 hover:bg-surface hover:border-patina transition-colors"
+            >
+              <div className="font-mono text-[10.5px] uppercase tracking-[0.18em] text-patina mb-2">
+                {t({ en: "Production Bundle · $59 vs $1,663", zh: "生产级套件 · $59 打包（单买 $1,663）" })}
+              </div>
+              <div className="font-display text-2xl md:text-3xl text-text group-hover:text-patina transition-colors leading-tight mb-2">
+                {t({ en: "Sovereign AI Hub (79 Tools · 77 Kits)", zh: "Sovereign AI Hub（79 工具 · 77 源码包）" })}
+              </div>
+              <p className="text-[14px] text-muted leading-relaxed mb-4">
+                {t({
+                  en: "79 live Base USDC x402 APIs & MCP servers plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and zero platform cut.",
+                  zh: "79 款在线 Base USDC x402 API 与 MCP 服务 + 77 套自托管 Node/CLI 源码包，内置 5 链 USDC/USDT 验签，零平台抽成。",
+                })}
+              </p>
+              <div className="font-mono text-[11px] uppercase tracking-[0.16em] text-patina">
+                {t({ en: "Open Sovereign AI Hub →", zh: "进入 Sovereign AI Hub →" })}
+              </div>
+            </a>
+          </div>
+          <div className="mt-5 flex flex-wrap gap-5 font-mono text-[11px] uppercase tracking-[0.16em] text-muted">
+            <a href="https://ai-for-money.psyverse.fun/?src=silicon-ideology" target="_blank" rel="noopener noreferrer" className="hover:text-amber transition-colors">
+              {t({ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" })}
+            </a>
+            <a href="https://psyverse.fun/payment?src=silicon-ideology" target="_blank" rel="noopener noreferrer" className="hover:text-amber transition-colors">
+              {t({ en: "WeChat · Alipay · Base USDC · PayPal ↗", zh: "微信 · 支付宝 · Base USDC · PayPal ↗" })}
+            </a>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

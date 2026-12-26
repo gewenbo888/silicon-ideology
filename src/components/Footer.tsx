@@ -36,8 +36,9 @@ export default function Footer() {
         <div className="space-y-2">
           <h5 className="micro text-dim">{t({ en: "Series & Sovereign", zh: "系列与主权" })}</h5>
           <ul className="space-y-1">
-            <li><a href="https://psyverse.fun/pay?src=silicon-ideology" target="_blank" rel="noopener noreferrer" className="text-amber hover:opacity-80 transition-opacity">{t({ en: "Reality Sovereignty ($29/$49)", zh: "《现实主权》(¥99/¥199)" })}</a></li>
-            <li><a href="https://sovereign-ai.psyverse.fun/?src=silicon-ideology" target="_blank" rel="noopener noreferrer" className="text-patina hover:opacity-80 transition-opacity">{t({ en: "77 AI Kits ($59 Bundle)", zh: "77 套 AI 源码 ($59)" })}</a></li>
+            <li><a href="https://psyverse.fun/pay?src=silicon-ideology&sku=master" target="_blank" rel="noopener noreferrer" className="text-amber hover:opacity-80 transition-opacity">{t({ en: "Reality Sovereignty ($29/$49)", zh: "《现实主权》(¥99/¥199)" })}</a></li>
+            <li><a href="https://psyverse.fun/pay?src=silicon-ideology&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="text-patina hover:opacity-80 transition-opacity">{t({ en: "81 AI Kits ($59 Bundle)", zh: "81 套 AI 源码 ($59)" })}</a></li>
+            <li><a href="https://sovereign-ai.psyverse.fun/?src=silicon-ideology" target="_blank" rel="noopener noreferrer" className="text-text hover:text-amber transition-colors">{t({ en: "83 Live x402 APIs", zh: "83 款在线 x402 工具" })}</a></li>
             <li><a href="https://ai-for-money.psyverse.fun/?src=silicon-ideology" target="_blank" rel="noopener noreferrer" className="text-text hover:text-amber transition-colors">{t({ en: "AI for Money", zh: "AI 搞钱配方库" })}</a></li>
             <li><a href="https://psyverse.fun/payment?src=silicon-ideology" target="_blank" rel="noopener noreferrer" className="text-text hover:text-amber transition-colors">{t({ en: "Direct Payment", zh: "统一收款通道" })}</a></li>
             <li><a href="https://psyverse.fun" className="text-text hover:text-amber transition-colors">psyverse.fun</a></li>
